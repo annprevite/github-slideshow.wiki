@@ -1,1 +1,0 @@
-![Tramonto](https://th.bing.com/th/id/OIP.m2cQHcev7E54D9ltXW2cKgHaFj?pid=ImgDet&rs=1)
